@@ -54,6 +54,8 @@ export const clients: Client[] = [
       tags.rn,
       tags.android,
       tags.ios,
+      tags.java,
+      tags.springBoot,
       tags.kt,
       tags.ddd,
       tags.tdd,

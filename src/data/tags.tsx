@@ -94,4 +94,8 @@ export const tags = {
     name: "Responsive Web Design",
     className: "text-blue-600 border-blue-600",
   },
+  springBoot: {
+    name: "Spring boot",
+    className: "text-green-600 border-green-600",
+  },
 };
